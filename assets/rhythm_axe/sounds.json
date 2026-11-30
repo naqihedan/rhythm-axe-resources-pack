@@ -22,5 +22,13 @@
         "stream": true
       }
     ]
+  },
+  "rhythm_axe.mobilys": {
+    "sounds": [
+      {
+        "name": "rhythm_axe:mobilys",
+        "stream": true
+      }
+    ]
   }
 }

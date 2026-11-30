@@ -22,3 +22,12 @@ _backup*/
 # 系统文件
 Thumbs.db
 .DS_Store
+
+# 天空盒（未完成，暂不推送；与数据包 .gitignore 的同一段规则配套）
+#   解禁时同时：① 恢复数据包 load.mcfunction / tick.mcfunction 里被注释的两行挂链
+#   ② 从数据包 .gitignore 移除 utilization/skybox/ ③ 提交本资源包的模型/贴图/_tools 脚本
+assets/rhythm_axe/items/skybox_*.json
+assets/rhythm_axe/models/item/skybox_*.json
+assets/rhythm_axe/textures/item/skybox/
+_tools/equirect_to_cubemap.py
+_tools/gen_skybox_test.py
